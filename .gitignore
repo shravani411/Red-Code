@@ -1,0 +1,8 @@
+# Never commit real data or keys
+data/
+*.db
+*.db-wal
+*.db-shm
+master.key
+.env
+node_modules/

@@ -1,0 +1,9 @@
+{
+  "name": "red-code-mvp",
+  "version": "0.1.0",
+  "description": "RED CODE: staff-only emergency medical summaries from a QR or NFC pass. Student prototype for SEVA FIRST 2026.",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": { "node": ">=22.13" },
+  "scripts": { "start": "node server.js", "test": "node --test test/api.test.js" }
+}
